@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/movie-explorer-app/static/css/main.049f02bc.css",
+    "main.js": "/movie-explorer-app/static/js/main.49ab4ea4.js",
+    "index.html": "/movie-explorer-app/index.html",
+    "main.049f02bc.css.map": "/movie-explorer-app/static/css/main.049f02bc.css.map",
+    "main.49ab4ea4.js.map": "/movie-explorer-app/static/js/main.49ab4ea4.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.049f02bc.css",
+    "static/js/main.49ab4ea4.js"
+  ]
+}
